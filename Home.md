@@ -1,4 +1,4 @@
-#  ............. HTML Task .............
+#  HTML Task
 In this task I created a html page  using various html tags like
 * paragraph
 * Headings(h1,h2,h3,h4,h5,h6)
@@ -13,7 +13,7 @@ In this task I created a html page  using various html tags like
 * center tag
 * bold tag
 
-code:-
+## code:-
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-1.png)
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-2.png)
