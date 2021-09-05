@@ -1,4 +1,4 @@
-#  HTML Task
+#  HTML TASK
 In this task I created a html page  using various html tags like
 * paragraph
 * Headings(h1,h2,h3,h4,h5,h6)
@@ -13,15 +13,46 @@ In this task I created a html page  using various html tags like
 * center tag
 * bold tag
 
-## code:-
+## Code:-
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-1.png)
+
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-2.png)
+
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-3.png)
+
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-4.png)
 
-output:-
+## Output:-
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1Out-1.png)
+
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1Out-2.png)
+
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1Out-3.png)
+
+
+# CSS TASK
+In this task I used table to create the recently opened tabs. And I used google icons to display notification icon and applies various external css styles.
+
+## Code:-
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2C-1.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2C-2.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2C-3.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2C-4.png)
+
+###CSS style sheet
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/T2Css-1.png)
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/T2Css-2.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/T2Css-3.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/T2Css-4.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/T2Css-5.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/T2Css-6.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/T2Css-7.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/T2Css-8.png)
+
+## Output:-
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2Out-1.png) 
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2Out-2.png)
 
