@@ -1,3 +1,15 @@
 #  ............. HTML Task .............
-In this task I created a html page 
+In this task I created a html page  using various html tags like
+* paragraph
+* Headings(h1,h2,h3,h4,h5,h6)
+* unordered list
+*ordered list
+*div
+*span
+*Italian tag
+* image tag
+* anchor tag
+* video tag
+* center tag
+* bold tag
 
