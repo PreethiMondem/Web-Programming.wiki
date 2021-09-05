@@ -44,14 +44,15 @@ In this task I created a html page  using various html tags like
 In this task I used table to create the recently opened tabs. And I used google icons to display notification icon and applies various external css styles.
 
 ## Code:-
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/Task2-1.png)
 
-![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2C-1.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/Task2-2.png)
 
-![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2C-2.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/Task2-3.png)
 
-![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2C-3.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/Task2-4.png)
 
-![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task2C-4.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/Task2-5.png)
 
 ###CSS style sheet
 
