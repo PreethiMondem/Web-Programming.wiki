@@ -16,3 +16,12 @@ In this task I created a html page  using various html tags like
 code:-
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-1.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-2.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-3.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-4.png)
+
+output:-
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1Out-1.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1Out-2.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1Out-3.png)
+
