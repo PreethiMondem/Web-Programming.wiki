@@ -13,3 +13,6 @@ In this task I created a html page  using various html tags like
 * center tag
 * bold tag
 
+code:-
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/document/task1C-1.png)
