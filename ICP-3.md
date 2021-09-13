@@ -38,7 +38,7 @@ According to the sample bootstrap mockup I have created my own responsive web pa
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/ICP3/documentation/task2-c1.PNG)
 
-![](https://github.com/PreethiMondem/Web-Programming/blob/main/ICP3/documentation/task2-c2.PNG\)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/ICP3/documentation/task2-c2.PNG)
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/ICP3/documentation/task2-c3.PNG)
 
