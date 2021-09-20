@@ -7,8 +7,8 @@ This task is performed by using onMouseOver() and onMouseOut() functions and use
 
 ## Output:-
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/ICP4/hoverO-1.PNG)
-![](https://github.com/PreethiMondem/Web-Programming/blob/main/ICP4/hoverO-1.PNG)
-https://github.com/PreethiMondem/Web-Programming/blob/main/ICP4/hoverO-3.png
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/ICP4/hover0-2.png)
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/ICP4/hoverO-3.png)
 
 
 # Task2 :- Github User Finder
