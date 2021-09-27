@@ -55,6 +55,7 @@ We can not select D-day less than the present time
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP5/CountDown_Output_4.PNG)
 
 
+
 ### ... To-Do List ...
 
 Initially the page looks like this
@@ -64,7 +65,7 @@ we can add task by typing it in the input field and should click the button.
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP5/List_Output_2.PNG)
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP5/List_Output_3.PNG)
 
-We can strike off the complete task by clicking the "Done" button
+We can strike off the completed task by clicking the "Done" button
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP5/List_Output_4.PNG)
 
 We can delete any completed or uncompleted task by clicking the "Delete" button
