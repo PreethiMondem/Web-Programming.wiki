@@ -14,7 +14,7 @@ In index.html the body tag contains <app-root> tag. So now it will navigate to a
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP5/appTs.PNG) 
 
-Here we see the selector value is "app-root". Now it will navigate to app.component.html. And we have wrote the logic for "To Do List" task in this ".ts" file, It has 3 functions one is to add task into the list, 2nd function is to delete the particular task from the list and the third function is to strike off of the particular list to represent the completion of the task. 
+Here we see the selector value is "app-root". Now it will navigate to app.component.html. And I have wrote the logic for "To Do List" task in this ".ts" file, It has 3 functions one is to add task into the list, 2nd function is to delete the particular task from the list and the third function is to strike off of the particular list to represent the completion of the task. 
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP5/appHtml-1.PNG)
 
@@ -28,7 +28,7 @@ So from app.component.html it will navigate to count-down.component.ts before To
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP5/countDownTs_2.PNG)
 
-In this component we can see the selector value is "app-count-down". So from here it will navigate to count-down.component.html. In count-down.component.ts file I have wrote the logic to find Number of hrs,mins,days from now to the future targeted event. And will display the timer.
+In this component we can see the selector value is "app-count-down". So from here it will navigate to count-down.component.html. In count-down.component.ts file I have wrote the logic to find Number of hrs, mins, days from now to the future targeted event. And will display the timer.
 
 Below is the count-down.component.html file
 
@@ -56,7 +56,6 @@ We can not select D-day less than the present time
 
 
 ### ... To-Do List ...
-
 
 Initially the page looks like this
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP5/List_Output_1.PNG)
