@@ -1,4 +1,5 @@
-#.... Angular Task ....
+# .... Angular Task ....
+
 In this ICP I have created Basic Count Down Timer and To Do List.
 
 Below is the directory of the project.
