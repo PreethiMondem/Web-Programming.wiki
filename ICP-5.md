@@ -1,5 +1,7 @@
 # .... Angular Task ....
 
+###  Video link:- https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=0a96ff5d-e53b-436c-ae99-ad9a012ad172
+###  Git-hub Link :- https://github.com/UMKC-APL-WebMobileProgramming/ICP5-PreethiMondem/tree/main/ICP5
 In this ICP I have created Basic Count Down Timer and To Do List.
 
 Below is the directory of the project.
