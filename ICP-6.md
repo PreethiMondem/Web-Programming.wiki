@@ -34,9 +34,15 @@ In search-recipe.component.ts I used http client services to retrieve data from 
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP6/output3.PNG)
 
+### Search 1
+
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP6/output4.PNG)
 
+### Search 3
+
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP6/output5.PNG)
+
+### Search 3
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP6/output6.PNG)
 
