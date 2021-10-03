@@ -1,3 +1,7 @@
+video link:-https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=21f06d75-1995-47b3-84b5-adb601538402
+source code:-https://github.com/UMKC-APL-WebMobileProgramming/ICP6-PreethiMondem/tree/main/source/MashUp
+wiki page:-https://github.com/PreethiMondem/Web-Programming/wiki/ICP-6/
+
 # Rest API's with Angular
 In this ICP I have used 2 API's where I retrieve data and display it in my angular application.
 ## API's 
