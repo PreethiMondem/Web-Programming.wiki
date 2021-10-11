@@ -1,0 +1,48 @@
+# Library Management System
+
+In this ICP we have created simple MEAN Stack Application ("Library Management System").This Application contains simple functions like delete book, update book, view all books, view all details of a particular book.
+
+### Mongo DB
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/MongoDB-initial.PNG)
+
+### book.js
+
+Here we have wrote methods to delete and update the selected book.
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/book.JS-1.PNG)
+
+### book-edit.html
+
+Here we have taken a form, we have retrieved the current values of selected book by using book-id and those values are set as default values in the input field and user can update the details that he want to update.
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookEditHTML-1.PNG)
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookEditHTML-2.PNG)
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookEditHTML-3.PNG)
+
+### book-edit.ts
+
+Here we have used getBook(id) method to get details of the selected book. Once the details are updated and the form is submited api.updateBook() method gets executed to update the details in Database.
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookEdit-TS-1.PNG)
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookEdit-TS-2.PNG)
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookEdit-TS-3.PNG)
+
+### book-edit.css
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookEditCSS.PNG)
+
+### book-details.html
+
+Here we have wrote code to display the book details of a particular book
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookDetail.html-1.PNG)
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookDetail.html-2.PNG)
+
+
+
+
