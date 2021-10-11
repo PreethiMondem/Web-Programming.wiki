@@ -43,6 +43,34 @@ Here we have wrote code to display the book details of a particular book
 
 ![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/bookDetail.html-2.PNG)
 
+## OUTPUT
+
+List of books 
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/output1.PNG)
+
+I have clicked on the "Maze Runner" Book. So all the details are displayed as it is navigated to "book-details" .
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/output-details-2.PNG)
+
+Now we have modified the details that we want to change.
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/output-update-1.PNG)
+
+The modified details are permanently saved.
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/output-update-2.PNG)
+
+Now we want to delete "Java Advance" Book.
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/output-delete-1.PNG)
+
+Book is deleted permanently. And is not displayed here.
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/output-delete-2.PNG)
+
+Changes are reflected in the database
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/db1.PNG)
+
+![](https://github.com/PreethiMondem/Web-Programming/blob/main/documentation_ICP7/db2.PNG)
+
 
 
 
