@@ -8,7 +8,7 @@ Email:- pmt4h@umsystem.edu
 ## My Partner
 Name:- Vamsi Gottugundala
 Email:- vgymc@umsystem.edu
-Repository:-
+Repository:-https://github.com/UMKC-APL-WebMobileProgramming/ICP7-VAMSIREDDY-G
 
 ## My report, video and source code link
 Video link:-https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=d7c61e40-1195-4251-96bc-adbe00328ac1
